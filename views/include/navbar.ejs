@@ -1,0 +1,26 @@
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/listing">AirBNB</a>
+      <button class="navbar-toggler">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link" aria-current="page" href="/listing">Home</a>
+          <a class="nav-link" href="/listing/new">Add new listing</a>
+        </div>
+          <div class="navbar-nav ms-auto">
+            <% if(!curruser){ %>
+              <a class="nav-link" aria-current="page" href="/signup">SignUp</a>
+              <a class="nav-link" href="/login/user">Login</a>
+              <% }  %>
+              <% if(curruser){ %>
+                <a class="nav-link" href="/user/logout">logout</a>
+                <% }  %>
+      
+           
+
+          </div>
+      </div>
+    </div>
+  </nav>

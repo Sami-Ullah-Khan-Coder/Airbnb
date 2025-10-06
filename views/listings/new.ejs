@@ -1,0 +1,45 @@
+<% layout('/layouts/boiler.ejs') %>
+
+    <body>
+
+        
+        <div class="row">
+            <div class="col-8 offset-2">
+                <h3 class="text-center mt-2" >Create a new listing</h3>
+                <form method="POST" action="/listing" enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label for="title" class="form-label">Title</label>
+                        <input type="text" name="listing[title]" class="form-control" required>
+                    </div>
+                    <div class="mb-3"> <label for="description" class="form-label">Description</label>
+                        <input type="text" name="listing[description]" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="image" class="form-label">Image</label>
+                        <input type="file" id="image" name="listing[image]" class="form-control" required>
+                    </div>
+                    <div class="row">
+                        <div class="col-4">
+                            <label for="price" class="form-label">Price</label>
+                            <input type="text" name="listing[price]" class="form-control" required>
+                        </div>
+                        <div class="col-8">
+                            <label for="location" class="form-label">Location</label>
+                            <input type="text" name="listing[location]" class="form-control" required>
+                        </div>
+                    </div>
+                        <div class="mb-3">
+                            <label for="country" class="form-label">country</label>
+                            <input type="text" name="listing[country]" class="form-control" required>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn btn-dark mb-3 col-12">submit</button>
+                        </div>
+                       
+                   
+
+
+                </form>
+            </div>
+        </div>
+    </body>

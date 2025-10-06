@@ -1,0 +1,24 @@
+<body>
+
+    <% layout('/layouts/boiler.ejs') %>
+        <h3 class="main-head">ALL LISTINGS</h3>
+        <div class="row row-cols-lg-3">
+            <% for(let listing of allList){ %>
+
+                <div class="card card-listing" style="width: 15rem; margin:1rem">
+                    <a href="/listing/<%= listing._id %>">
+                        <img src="<%= listing.image.url %>" class="card-img-top" alt="insert image">
+                        <div class="card-body">
+                            <p class="card-text">
+                              Name: <%= listing.title %>
+                            </p>
+                            <p class="card-text">
+                               Price: <%= listing.price %> Per Night
+                            </p>
+                        </div>
+                    </a>
+                </div>
+
+                <% } %>
+        </div>
+</body>
